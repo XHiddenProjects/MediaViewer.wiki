@@ -1,4 +1,4 @@
-To activate the method, let's start with a template.
+This is a basic setup of how to use the MediaViewing library.
 
 **Index.html**
 ```html
