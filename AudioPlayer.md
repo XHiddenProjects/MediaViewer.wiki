@@ -55,9 +55,9 @@ Certainly! Here is the updated style variable table with your new variables:
 | `--audio-player-container-bg` | player-container-bg | Color | `#5d5d5d` | Background color of audio player container |
 | `--audio-player-container-color` | player-container-color | Color | `255, 255, 255` | Text color inside audio player container (RGB values) |
 | `--audio-progress` | progress-background | Color | `#363636` | Audio progress background color |
-| `--audio-progress-bar` | progress | Color | `#09cbf2` | Audio progress bar color |
+| `--audio-progress-bar` | progress-bar | Color | `#09cbf2` | Audio progress bar color |
 | `--audio-progress-hover` | progress-hover | Color | `#d8d8d8` | Hover color for progress bar |
-| `--audio-progress-buffer` | buffer | Color | `rgba(170, 170, 170, 0.85)` | Buffer bar color |
+| `--audio-progress-buffer` | progress-buffer | Color | `rgba(170, 170, 170, 0.85)` | Buffer bar color |
 | `--audio-captions-bg` | captions-bg | Color | `rgba(0,0,0,0.85)` | Captions background color |
 | `--audio-captions-color` | captions-color | Color | `#fefefe` | Captions text color |
 | `--audio-loop-active` | loop-active | Color | `#74c039` | Loop active indicator color |
