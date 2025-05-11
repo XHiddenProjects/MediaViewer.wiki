@@ -1,4 +1,3 @@
-# Setup
 To activate the method, let's start with a template.
 
 **Index.html**
