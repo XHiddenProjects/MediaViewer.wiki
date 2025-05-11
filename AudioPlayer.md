@@ -43,32 +43,22 @@ new AudioPlayer('.demo', {
 
 
 # Styles
+Certainly! Here is the updated style variable table with your new variables:
+
 | Variable | Name | Values | Default | Description |
 | -------- | ---- | ------ | ------- | ----------- |
-| `--video-progress-background` | progress-background | Color | `rgb(125, 125, 125, .85)` | Progress background color |
-| `--video-progress` | progress | Color | `#ff0000` | Video progress bar color |
-| `--video-controls-color` | controls-color | Color | `#fff` | Color of video controls |
-| `--video-volume-thumb` | volume-thumb | Color | `#fff` | Volume slider thumb color |
-| `--video-volume-border` | volume-border | Color | `transparent` | Volume slider border color |
-| `--video-volume-track-before` | volume-track-before | Color | `#e7e7e7` | Volume track before thumb color |
-| `--video-volume-track-after` | volume-track-after | Color | `#c8c8c8` | Volume track after thumb color |
-| `--video-bg` | bg | Color | `#000` | Video background color |
-| `--video-checkpoint` | checkpoint | Color | `rgba(195, 195, 195, 0.85)` | Checkpoint overlay color |
-| `--video-buffer` | buffer | Color | `rgba(151, 154, 154, 0.85)` | Buffer bar color |
-| `--video-autoplay-checked` | autoplay-checked | Color | `rgb(151, 154, 154)` | Autoplay checkbox checked state color |
-| `--video-autoplay-bg` | autoplay-bg | Color | `rgba(151, 154, 154, 0.5)` | Autoplay background color |
-| `--video-autoplay-thumb` | autoplay-thumb | Color | `#fff` | Autoplay thumb color |
-| `--video-cc-active` | cc-active | Color | `#ff0000` | Closed caption active color |
-| `--video-preview-timestamp` | preview-timestamp | Color | `#fff` | Preview timestamp color |
-| `--video-settings-bg` | settings-bg | Color | `rgba(35, 35, 35, 0.75)` | Settings menu background color |
-| `--video-settings-color` | settings-color | Color | `#fff` | Settings menu text color |
-| `--video-settings-hover` | settings-hover | Color | `rgba(172, 172, 172, 0.86)` | Settings hover color |
-| `--video-pip-overlay` | pip-overlay | Color | `rgba(62, 62, 62, 0.45)` | PiP overlay color |
-| `--video-pip-overlay-color` | pip-overlay-color | Color | `#fff` | PiP overlay text color |
-| `--video-playlist` | playlist | Color | `rgba(0,0,0,0.85)` | Playlist background color |
-| `--video-playlist-time` | playlist-time | Color | `#fff` | Playlist time text color |
-| `--video-playlist-time-bg` | playlist-time-bg | Color | `rgba(0,0,0,0.85)` | Playlist time background color |
-| `--video-error-bg` | error-bg | Color | `#000` | Error message background color |
-| `--video-error-color` | error-color | Color | `#fff` | Error message text color |
-| `--video-title-color` | title-color | Color | `#fefefe` | Video title text color |
+| `--audio-playlist-background` | playlist-background | Color | `#04070b` | Audio playlist background color |
+| `--audio-playlist-color` | playlist-color | Color | `#afcde2` | Audio playlist text color |
+| `--audio-playlist-heading` | playlist-heading | Color | `#9ca4aa` | Audio playlist heading color |
+| `--audio-playlist-hover` | playlist-hover | Color | `rgb(102, 177, 204, 0.85)` | Hover color for playlist items |
+| `--audio-playlist-hover-color` | playlist-hover-color | Color | `#fff` | Playlist item hover text color |
+| `--audio-player-container-bg` | player-container-bg | Color | `#5d5d5d` | Background color of audio player container |
+| `--audio-player-container-color` | player-container-color | Color | `255, 255, 255` | Text color inside audio player container (RGB values) |
+| `--audio-progress` | progress-background | Color | `#363636` | Audio progress background color |
+| `--audio-progress-bar` | progress | Color | `#09cbf2` | Audio progress bar color |
+| `--audio-progress-hover` | progress-hover | Color | `#d8d8d8` | Hover color for progress bar |
+| `--audio-progress-buffer` | buffer | Color | `rgba(170, 170, 170, 0.85)` | Buffer bar color |
+| `--audio-captions-bg` | captions-bg | Color | `rgba(0,0,0,0.85)` | Captions background color |
+| `--audio-captions-color` | captions-color | Color | `#fefefe` | Captions text color |
+| `--audio-loop-active` | loop-active | Color | `#74c039` | Loop active indicator color |
 
