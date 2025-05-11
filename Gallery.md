@@ -22,21 +22,21 @@ new Gallery('.demo', {
 # Configurations
 | Label | Type | Values | Default | Description | Required |
 | ----- | ---- | ------ | ------- | ----------- | -------- |
-| speed | Number | + :infinity:     | 500     | Changes the speed of the carousel **(in ms)** | :heavy_multiplication_x: |
-| interval | Number | + :infinity:  | 5000    | How long to wait until next slide **(in ms)** | :heavy_multiplication_x: |
-| autoplay | Boolean | `true`, `false` | true | Automatically play the slides | :heavy_multiplication_x: |
-| loop | Boolean | `true`, `false` | true | Loop around the slides | :heavy_multiplication_x: |
-| slides | String[] | | `[]` | Slides to insert into the carousel | :heavy_check_mark: |
-| captions | String[] | | `[]` | Slides to insert into the carousel | :heavy_multiplication_x: |
-| start | Number | + :infinity: | 0 | Starts at the index of the slide, 0=_begining slide_ | :heavy_multiplication_x: |
-| controls | Boolean | `true`, `false` | false | Insert controls on the carousel | :heavy_multiplication_x: |
-| indicator | Boolean | `true`, `false` | false | Insert indicators on the carousel | :heavy_multiplication_x: |
-| transition | String | `none`, `slide`, `fade` | "none" | Give transition to the slides | :heavy_multiplication_x: |
+| images | String[] |    | `[]`     | Inserts images from path into the gallery | :heavy_check_mark: |
+| captions | String[] |    | `[]`     | Adds captions to the images | :heavy_multiplication_x:  |
+| zoom | Boolean |  `true`, `false`  | `false`     | Enable zoom function on image click | :heavy_multiplication_x:  |
+| gap | String | `{num}{css_measure}`   | `0px`     | Adds gap to images | :heavy_multiplication_x:  |
+| autoResize | Boolean | `true`, `false` | `false`| Automatically reajust image placements base on screen size | :heavy_multiplication_x:  |
+| static | Boolean | `true`, `false` | `false`| Only closes when the **x** is pressed. **_zoom must be enabled_** | :heavy_multiplication_x:  |
+
 
 # Styles
 | Variable | Name | Values | Default | Description |
 | -------- | ---- | ------ | ------- | ----------- |
-| `--carousel-control-color` | control-color | Color | `#cdcdcd` | Control forecolor |
-| `--carousel-indicator-color` | indicator-color | Color | `rgb(234, 234, 234)` | Indicator forecolor |
-| `--carousel-captions-color` | captions-color | Color | `#eceaea` | Captions forecolor |
+| `--gallery-max-cols` | max-cols | size | `300px` | Maximum column size |
+| `--gallery-gap` | gap | size | `10px` | Change the gap size |
+| `--gallery-captions-bg` | captions-bg | Color | `rgba(47, 47, 47, 0.6)` | Captions background color |
+| `--gallery-captions-color` | captions-color | Color | `#FFF` | Captions forecolor |
+| `--gallery-backdrop` | backdrop | Color | `rgba(47, 47, 47, 0.86)` | Zoom backdrop background |
+| `--gallery-box-shadow` | box-shadow | Color | `rgba(173,168,173,1)` | Box shadow |
 
