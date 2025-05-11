@@ -1,7 +1,7 @@
 # Setup
 To set up, here is the code
 ```js
-import {startup, Carousel} from 'js/es6/mediaviewer.min.js';
+import {startup, Carousel} from 'js/es6/mediaviewer.js';
 startup(); //Loads up the library
 
 /**
