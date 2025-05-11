@@ -52,6 +52,7 @@ new VideoPlayer('.demo', {
 | autoplay | Boolean | `true`, `false`  | `false` | Automatically plays video on document click | :heavy_multiplication_x: |
 | preloaded | String | `'auto'`, `'metadata'`, `'none'`  | `auto` | Adds a preload to the video | :heavy_multiplication_x: |
 | controls | Boolean | `true`, `false`  | `true` | Adds controls | :heavy_multiplication_x: |
+| loop | Boolean | `true`, `false`  | `false` | Loops video | :heavy_multiplication_x: |
 | playlists | Object[] |   | `[]` | Creates a playlists | :heavy_check_mark: |
 | playlists.poster | String |  |  | Poster for the video | :heavy_check_mark: |
 | playlists.title | String |  |  | Title for the video | :heavy_check_mark: |
