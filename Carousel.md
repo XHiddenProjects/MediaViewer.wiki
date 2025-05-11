@@ -33,7 +33,7 @@ new Carousel('.demo', {
 | indicator | Boolean | `true`, `false` | false | Insert indicators on the carousel | :heavy_multiplication_x: |
 | transition | String | `none`, `slide`, `fade` | "none" | Give transition to the slides | :heavy_multiplication_x: |
 
-# Styls
+# Styles
 | Variable | Name | Values | Default | Description |
 | -------- | ---- | ------ | ------- | ----------- |
 | `--carousel-control-color` | control-color | Color | `#cdcdcd` | Control forecolor |
