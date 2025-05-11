@@ -32,3 +32,11 @@ new Carousel('.demo', {
 | controls | Boolean | `true`, `false` | false | Insert controls on the carousel | :heavy_multiplication_x: |
 | indicator | Boolean | `true`, `false` | false | Insert indicators on the carousel | :heavy_multiplication_x: |
 | transition | String | `none`, `slide`, `fade` | "none" | Give transition to the slides | :heavy_multiplication_x: |
+
+# Styls
+| Variable | Name | Values | Default | Description |
+| -------- | ---- | ------ | ------- | ----------- |
+| `--carousel-control-color` | control-color | Color | `#cdcdcd` | Control forecolor |
+| `--carousel-indicator-color` | indicator-color | Color | `rgb(234, 234, 234)` | Indicator forecolor |
+| `--carousel-captions-color` | captions-color | Color | `#eceaea` | Captions forecolor |
+
