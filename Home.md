@@ -20,3 +20,12 @@ _These will be injected into your website automatically._
 * [css/mediaviewer.css](https://github.com/XHiddenProjects/MediaViewer/blob/master/css/mediaviewer.css)
 * [css/mediaviewer-mobile.css](https://github.com/XHiddenProjects/MediaViewer/blob/master/css/mediaviewer-mobile.css)
 
+# Support
+| JS | Supported |
+| -- | --------- |
+| ES6 | ✔️       |
+| React | ✖️      |
+| Vue.js | ✖️      |
+| Angular | ✖️      |
+| Express.js | ✖️      |
+
