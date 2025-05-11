@@ -17,7 +17,7 @@ This is a basic setup of how to use the MediaViewing library.
 **demo.js**
 ```js
 // Add or Remove other media viewing libraries 
-import {startup, Carousel, Gallery, VideoPlayer, AudioPlayer,...} from 'js/es6/mediaviewer.min.js';
+import {startup} from 'js/es6/mediaviewer.min.js';
 startup(); //Loads up the library
 ```
 Use the [Table](https://github.com/XHiddenProjects/MediaViewer/wiki#introduction) to know what viewers are supported
