@@ -9,5 +9,14 @@ Support types:
 | VideoPlayer  | Videos     | :heavy_check_mark: |
 | AudioPlayer  | Audios     | :heavy_check_mark: |
 
-**Note: _Multi-support_ means it can support more than 1 media at once, ex. Gallery can hold 1+ images**
+**Note: _Multi-support_ means it can simultaneously support more than 1 media, ex. Gallery can hold 1+ images**
+
+# Requirements
+_These will be injected into your website automatically._
+
+* [Orlinkzz/fontawesome-pro-v6.7.0](https://github.com/Orlinkzz/fontawesome-pro-v6.7.0)
+* [Google Fonts](https://fonts.googleapis.com/css2?family=Cedarville+Cursive&family=Cutive+Mono&family=Dancing+Script:wght@400..700&family=Handlee&family=PT+Mono&family=PT+Sans+Caption:wght@400;700&family=PT+Serif+Caption:ital@0;1&display=swap)
+* [ushelp/EasyQRCodeJS](https://github.com/ushelp/EasyQRCodeJS)
+* [css/mediaviewer.css](https://github.com/XHiddenProjects/MediaViewer/blob/master/css/mediaviewer.css)
+* [css/mediaviewer-mobile.css](https://github.com/XHiddenProjects/MediaViewer/blob/master/css/mediaviewer-mobile.css)
 
