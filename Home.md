@@ -24,6 +24,7 @@ _These will be injected into your website automatically._
 | JS | Supported |
 | -- | --------- |
 | ES6 | ✔️       |
+| jQuery | :heavy_multiplication_x:  |
 | React | ✖️      |
 | Vue.js | ✖️      |
 | Angular | ✖️      |
