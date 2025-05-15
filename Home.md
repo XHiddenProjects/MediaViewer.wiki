@@ -1,3 +1,31 @@
+# Table of contents
+* [Home](https://github.com/XHiddenProjects/MediaViewer/wiki)
+  * [Introduction](https://github.com/XHiddenProjects/MediaViewer/wiki#introduction)
+  * [Requirements](https://github.com/XHiddenProjects/MediaViewer/wiki#requirements)
+  * [Support](https://github.com/XHiddenProjects/MediaViewer/wiki#support)
+* [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/Setup)
+* [Carousel](https://github.com/XHiddenProjects/MediaViewer/wiki/Carousel)
+  * [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/Carousel#setup)
+  * [Configuration](https://github.com/XHiddenProjects/MediaViewer/wiki/Carousel#configurations)
+  * [Styles](https://github.com/XHiddenProjects/MediaViewer/wiki/Carousel#styles)
+* [Gallery](https://github.com/XHiddenProjects/MediaViewer/wiki/Gallery)
+  * [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/Gallery#setup)
+  * [Configuration](https://github.com/XHiddenProjects/MediaViewer/wiki/Gallery#configurations)
+  * [Styles](https://github.com/XHiddenProjects/MediaViewer/wiki/Gallery#styles)
+* [VideoPlayer](https://github.com/XHiddenProjects/MediaViewer/wiki/VideoPlayer)
+  * [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/VideoPlayer#setup)
+  * [Configuration](https://github.com/XHiddenProjects/MediaViewer/wiki/VideoPlayer#configurations)
+  * [Styles](https://github.com/XHiddenProjects/MediaViewer/wiki/VideoPlayer#styles)
+* [AudioPlayer](https://github.com/XHiddenProjects/MediaViewer/wiki/AudioPlayer)
+  * [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/AudioPlayer#setup)
+  * [Configuration](https://github.com/XHiddenProjects/MediaViewer/wiki/AudioPlayer#configurations)
+  * [Styles](https://github.com/XHiddenProjects/MediaViewer/wiki/AudioPlayer#styles)
+* [Extensions](https://github.com/XHiddenProjects/MediaViewer/wiki/Extensions)
+  * [Setup](https://github.com/XHiddenProjects/MediaViewer/wiki/Extensions#setup)
+  * [Writing your own](https://github.com/XHiddenProjects/MediaViewer/wiki/Extensions#writing-your-own)
+  * [Executing](https://github.com/XHiddenProjects/MediaViewer/wiki/Extensions#executing)
+
+
 # Introduction
 Welcome to _**MediaViewer**_, an open-source multi-media viewing software in JavaScript. This supports all devices, keeps things very simple, and makes coding easier for developers to generate all media types.
 
