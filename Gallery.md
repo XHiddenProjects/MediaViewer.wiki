@@ -40,3 +40,15 @@ new Gallery('.demo', {
 | `--gallery-backdrop` | backdrop | Color | `rgba(47, 47, 47, 0.86)` | Zoom backdrop background |
 | `--gallery-box-shadow` | box-shadow | Color | `rgba(173,168,173,1)` | Box shadow |
 
+# HTML
+To operate in HTML, use the following code
+
+```html
+<!--Replace ... with any of the valid configurations-->
+<div media-gallery data-zoom data-autoResize ...>
+    <img src="images/img1.jpg" alt="Rome" .../>
+    <img src="images/img2.jpg" data-caption="Tiger" .../>
+    <img src="images/img3.jpg" data-caption="Sailboat" .../>
+</div>
+<script type="module" src="./demos/autoloader.js"></script>
+```
