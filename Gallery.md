@@ -50,5 +50,5 @@ To operate in HTML, use the following code
     <img src="images/img2.jpg" data-caption="Tiger" .../>
     <img src="images/img3.jpg" data-caption="Sailboat" .../>
 </div>
-<script type="module" src="./demos/autoloader.js"></script>
+<script type="module" src="autoloader.js"></script>
 ```
