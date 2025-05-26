@@ -118,5 +118,5 @@ To operate in HTML, use the following code
         </videoplayer>
     </playlists>
 </div>
-<script type="module" src="./demos/autoloader.js"></script>
+<script type="module" src="autoloader.js"></script>
 ```
