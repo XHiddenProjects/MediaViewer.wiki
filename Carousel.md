@@ -42,7 +42,7 @@ new Carousel('.demo', {
 
 
 # HTML
-To operate in HTML, use this following code
+To operate in HTML, use the following code
 
 ```html
 <!--Replace ... with any of the valid configurations-->
