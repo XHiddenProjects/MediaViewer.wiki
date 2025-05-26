@@ -40,3 +40,17 @@ new Carousel('.demo', {
 | `--carousel-indicator-color` | indicator-color | Color | `rgb(234, 234, 234)` | Indicator forecolor |
 | `--carousel-captions-color` | captions-color | Color | `#eceaea` | Captions forecolor |
 
+
+# HTML
+To operate in HTML use this following code
+
+```html
+<!--Replace ... with any of the valid configurations-->
+<div media-carousel controls data-indicator ...>
+    <img src="images/img1.jpg" alt="Rome" .../>
+    <img src="images/img2.jpg" data-caption="Tiger" .../>
+    <img src="images/img3.jpg" data-caption="Sailboat" .../>
+</div>
+<script type="module" src="./demos/autoloader.js"></script>
+```
+
