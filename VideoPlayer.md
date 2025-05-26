@@ -98,3 +98,25 @@ new VideoPlayer('.demo', {
 | `--video-error-color` | error-color | Color | `#fff` | Error message text color |
 | `--video-title-color` | title-color | Color | `#fefefe` | Video title text color |
 
+# HTML
+To operate in HTML, use the following code
+
+```html
+<!--Replace ... with any of the valid configurations-->
+<div media-video-player controls>
+    <playlists>
+        <videoplayer title="Big Buck Bunny" data-author="Blender Foundation" ...>
+            <video src="videos/demo.mp4" data-quality="auto" ...></video>
+            <video src="videos/demo_1080p.mp4" data-quality="1080" ...></video>
+            <video src="videos/demo_144p.mp4" data-quality="144" ...></video>
+            <track src="tracks/en-US.vtt" kind="subtitles" srclang="en" label="English" ...></track>
+            <track src="tracks/de-DE.vtt" kind="subtitles" srclang="de" label="German" ...></track>
+            <track src="tracks/chapters.vtt" kind="chapters" srclang="en" label="English" ...></track>
+        </videoplayer>
+        <videoplayer title="Electric Callboy - Everytime We Touch (TEKKNO Version) OFFICIAL VIDEO" data-author="Electric Callboy" ...>
+            <video src="videos/video2.mp4"></video>
+        </videoplayer>
+    </playlists>
+</div>
+<script type="module" src="./demos/autoloader.js"></script>
+```
