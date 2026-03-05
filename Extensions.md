@@ -1,7 +1,7 @@
 # Setup
 ```js
-import { Extension, Config, Styles } from "../js/es6/mediaviewer-extension.js";
-import {startup, ...} from 'js/es6/mediaviewer.js';
+import { Extension, Config, Styles } from "../js/mediaviewer-extension.js";
+import {startup, ...} from 'js/mediaviewer.js';
 startup(); //Loads up the library
 ```
 
