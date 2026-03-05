@@ -45,6 +45,7 @@ Support types:
 | Gallery      | Images     | :heavy_check_mark: |
 | VideoPlayer  | Videos     | :heavy_check_mark: |
 | AudioPlayer  | Audios     | :heavy_check_mark: |
+| Before and After slider | Images | :heavy_check_mark: |
 
 **Note: _Multi-support_ means it can simultaneously support more than 1 media, ex. Gallery can hold 1+ images**
 
