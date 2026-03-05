@@ -1,7 +1,7 @@
 # Setup
 To set up, here is the code
 ```js
-import {startup, VideoPlayer} from 'js/es6/mediaviewer.js';
+import {startup, VideoPlayer} from 'js/mediaviewer.js';
 startup(); //Loads up the library
 
 /**
