@@ -88,10 +88,19 @@ new Flipbook('.demo', {
 # Styles
 | Variable | Name | Values | Default | Description |
 | -------- | ---- | ------ | ------- | ----------- |
-| `--before-after-bar-width` | bar-width | size | `2px` | Changes the bar width |
-| `--before-after-handle-bg` | handle-bg | Color | `#fff` | Handle background |
-| `--before-after-knob-size` | knob-size | size | `28px` | Knob size |
-| `--before-after-pos` | pos | position | `50%` | bar default position |
+| `--flipbook-bg` | bg | color | `#f6f8fa` | Flipbook background |
+| `--flipbook-page-bg` | page-bg | color | `#ffffff` | Page background |
+| `--flipbook-shadow` | shadow | color | `rgba(0,0,0,.18)` | shadow color |
+| `--flipbook-accent` | accent | color | `#4badde` | Accent color |
+| `--flipbook-ink` | ink | color | `#0b0f14` | Ink color |
+| `--flipbook-toolbar-bg` | toolbar-bg | color | `#fff` | Toolbar background |
+| `--flipbook-toolbar-color` | toolbar-color | color | `#0b0f14` | Toolbar color |
+| `--flipbook-contrast-bg` | contrast-bg | color | `#0b0f14` | Contrast background |
+| `--flipbook-contrast-ink` | contrast-ink | color | `#ffffff` | Contrast ink |
+| `--flip-shadow-color` | shadow-color | color | `rgba(0, 0, 0, .26)` | Drop shadow color |
+| `--flip-shadow-color-min` | shadow-color-min | color | `rgba(0, 0, 0, .12)` | Drop shadow color at start/end |
+| `--flip-bulge-scale` | bulge-scale | number | `1.015` | Bulge scale |
+| `--flip-bulge-skew` | bulge-skew | number | `0.35deg` | Bulge curviness |
 
 
 # HTML
@@ -99,6 +108,21 @@ To operate in HTML, use the following code
 
 ```html
 <!--Replace ... with any of the valid configurations-->
-<div media-before-after before="..." after="..." ...></div>
+<div class="wrap">
+    <section
+      id="..."
+      class="..."
+      media-flipbook
+      data-width="..."
+      data-height="..."
+      data-highlight-colors="..."
+      data-persist-key="..."
+      data-styles="...">
+      <!-- Text page -->
+      <page>
+       ...
+      </page>
+    </section>
+</div>
 <script src="autoloader.js" type="module"></script>
 ```
